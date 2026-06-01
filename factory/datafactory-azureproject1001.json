@@ -1,0 +1,15 @@
+{
+	"name": "datafactory-azureproject1001",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Enabled",
+			"editable": true
+		}
+	},
+	"location": "eastus",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "ffe770f0-d83a-4799-8a0c-7d16b111950e",
+		"tenantId": "b666f19c-a082-4c9f-95e8-ca5c3a4d27a0"
+	}
+}
